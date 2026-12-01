@@ -1,0 +1,1430 @@
+{
+ "meta": {
+  "name": "QanoonAI Statutory Knowledge Base",
+  "version": "1.0.0",
+  "jurisdiction": "Pakistan",
+  "compiled": "2026-11",
+  "disclaimer": "Curated, paraphrased summaries prepared for a hackathon prototype. Section numbers, ingredients and offence classification (cognizable / bailable / court) follow the Second Schedule CrPC and the statutes as understood at compile time; entries flagged verify=true should be re-checked against the official gazette text and latest amendments. This is legal information, not legal advice."
+ },
+ "acts": {
+  "PPC": {
+   "name": "Pakistan Penal Code, 1860",
+   "short": "PPC",
+   "kind": "Substantive criminal law",
+   "core": true
+  },
+  "CrPC": {
+   "name": "Code of Criminal Procedure, 1898",
+   "short": "CrPC",
+   "kind": "Criminal procedure",
+   "core": true
+  },
+  "CPC": {
+   "name": "Code of Civil Procedure, 1908",
+   "short": "CPC",
+   "kind": "Civil procedure",
+   "core": true
+  },
+  "QSO": {
+   "name": "Qanun-e-Shahadat Order, 1984",
+   "short": "QSO",
+   "kind": "Law of evidence",
+   "core": true
+  },
+  "LA": {
+   "name": "Limitation Act, 1908",
+   "short": "Limitation Act",
+   "kind": "Statutory deadlines",
+   "core": true
+  },
+  "SRA": {
+   "name": "Specific Relief Act, 1877",
+   "short": "SRA",
+   "kind": "Supplementary civil law",
+   "core": false
+  },
+  "ICA": {
+   "name": "Contract Act, 1872",
+   "short": "Contract Act",
+   "kind": "Supplementary civil law",
+   "core": false
+  },
+  "PECA": {
+   "name": "Prevention of Electronic Crimes Act, 2016",
+   "short": "PECA",
+   "kind": "Supplementary criminal law",
+   "core": false
+  }
+ },
+ "entries": [
+  {
+   "id": "PPC-379",
+   "act": "PPC",
+   "section": "378/379",
+   "cite": "Sections 378 and 379 PPC",
+   "title": "Theft",
+   "summary": "Theft is the dishonest taking of movable property out of another person's possession, without that person's consent, intending to move it away. Section 379 prescribes the punishment.",
+   "ingredients": [
+    {
+     "id": "dishonest",
+     "text": "Dishonest intention to take the property",
+     "needs_any": [
+      "taking"
+     ]
+    },
+    {
+     "id": "movable",
+     "text": "The property is movable",
+     "needs_any": [
+      "taking"
+     ]
+    },
+    {
+     "id": "possession",
+     "text": "Taken out of the possession of another without consent",
+     "needs_any": [
+      "taking"
+     ]
+    }
+   ],
+   "punishment": "Imprisonment up to 3 years, or fine, or both.",
+   "max_years": 3,
+   "classification": {
+    "cognizable": true,
+    "bailable": false,
+    "triable_by": "Magistrate (1st class)",
+    "verify": true
+   },
+   "principles": [
+    "Report promptly: unexplained delay in lodging an FIR is examined closely by courts."
+   ],
+   "keywords": [
+    "theft",
+    "stolen",
+    "stole",
+    "chori",
+    "snatched",
+    "movable property"
+   ],
+   "related": [
+    "CrPC-154"
+   ]
+  },
+  {
+   "id": "PPC-403",
+   "act": "PPC",
+   "section": "403",
+   "cite": "Section 403 PPC",
+   "title": "Dishonest misappropriation of property",
+   "summary": "Whoever dishonestly misappropriates or converts to his own use any movable property commits this offence. Unlike criminal breach of trust, the property need not have been entrusted to the accused.",
+   "ingredients": [
+    {
+     "id": "property",
+     "text": "Movable property belonging to another",
+     "needs_any": [
+      "entrustment",
+      "obligation"
+     ]
+    },
+    {
+     "id": "misuse",
+     "text": "Dishonest misappropriation or conversion to own use",
+     "needs_any": [
+      "misappropriation"
+     ]
+    }
+   ],
+   "punishment": "Imprisonment up to 2 years, or fine, or both.",
+   "max_years": 2,
+   "classification": {
+    "cognizable": false,
+    "bailable": true,
+    "triable_by": "Magistrate",
+    "verify": true
+   },
+   "principles": [
+    "Courts distinguish a civil money dispute from dishonest misappropriation: dishonest intention must be shown."
+   ],
+   "keywords": [
+    "misappropriation",
+    "converted to own use",
+    "embezzle",
+    "kept my money"
+   ],
+   "related": [
+    "PPC-406",
+    "CrPC-200"
+   ]
+  },
+  {
+   "id": "PPC-406",
+   "act": "PPC",
+   "section": "405/406",
+   "cite": "Sections 405 and 406 PPC",
+   "title": "Criminal breach of trust",
+   "summary": "A person who is entrusted with property, or with dominion over it, and dishonestly misappropriates it, converts it to his own use, or disposes of it in violation of a legal direction or contract, commits criminal breach of trust (s.405). Section 406 prescribes the punishment.",
+   "ingredients": [
+    {
+     "id": "entrusted",
+     "text": "Property (or dominion over it) was entrusted to the accused",
+     "needs_any": [
+      "entrustment"
+     ]
+    },
+    {
+     "id": "misappropriation",
+     "text": "Dishonest misappropriation, conversion, use or disposal of that property",
+     "needs_any": [
+      "misappropriation"
+     ]
+    },
+    {
+     "id": "violation",
+     "text": "Contrary to the terms of the trust or a legal direction",
+     "needs_any": [
+      "entrustment"
+     ]
+    }
+   ],
+   "punishment": "Imprisonment up to 7 years, or fine, or both.",
+   "max_years": 7,
+   "classification": {
+    "cognizable": true,
+    "bailable": false,
+    "triable_by": "Magistrate (1st class)",
+    "verify": false
+   },
+   "principles": [
+    "Mere failure to repay a loan or perform a contract is not criminal breach of trust: entrustment and dishonest misappropriation must both be shown.",
+    "Non-bailable but outside the prohibitory clause of s.497(1) CrPC, so bail is the rule and refusal the exception (Tariq Bashir v. The State, PLD 1995 SC 34)."
+   ],
+   "keywords": [
+    "breach of trust",
+    "entrusted",
+    "partner",
+    "amanat",
+    "khayanat",
+    "misappropriated funds",
+    "business partner"
+   ],
+   "related": [
+    "PPC-403",
+    "PPC-420",
+    "CrPC-154"
+   ]
+  },
+  {
+   "id": "PPC-420",
+   "act": "PPC",
+   "section": "415/420",
+   "cite": "Sections 415 and 420 PPC",
+   "title": "Cheating and dishonestly inducing delivery of property",
+   "summary": "Cheating (s.415) is deceiving a person fraudulently or dishonestly so that he delivers property or consents to its retention, or does something he would not otherwise do. Section 420 punishes cheating that dishonestly induces delivery of property or the making of a valuable security.",
+   "ingredients": [
+    {
+     "id": "deception",
+     "text": "Deception of the complainant (false representation, fake identity, false promise)",
+     "needs_any": [
+      "deception"
+     ]
+    },
+    {
+     "id": "inducement",
+     "text": "The complainant was thereby induced to deliver money or property",
+     "needs_any": [
+      "money_trail",
+      "deception"
+     ]
+    },
+    {
+     "id": "intent",
+     "text": "Dishonest intention existing at the time of the promise or representation",
+     "needs_any": []
+    }
+   ],
+   "punishment": "Imprisonment up to 7 years, and fine.",
+   "max_years": 7,
+   "classification": {
+    "cognizable": true,
+    "bailable": true,
+    "triable_by": "Magistrate (1st class)",
+    "verify": true,
+    "note": "Superior courts have treated s.420 as bailable under the Second Schedule; when charged with non-bailable offences (e.g. 406, 489-F) those rules govern bail."
+   },
+   "principles": [
+    "Breach of promise alone is not cheating: dishonest intention must exist from the start (at the time of the inducement).",
+    "A payment trail plus messages showing the false representation is the usual core of the prosecution case."
+   ],
+   "keywords": [
+    "cheating",
+    "fraud",
+    "scam",
+    "fake",
+    "dhoka",
+    "advance paid",
+    "freelance",
+    "blocked",
+    "online fraud",
+    "visa fraud"
+   ],
+   "related": [
+    "PECA-14",
+    "PPC-406",
+    "CrPC-154",
+    "CrPC-22A"
+   ]
+  },
+  {
+   "id": "PPC-489F",
+   "act": "PPC",
+   "section": "489-F",
+   "cite": "Section 489-F PPC",
+   "title": "Dishonestly issuing a cheque",
+   "summary": "Whoever dishonestly issues a cheque towards repayment of a loan or fulfilment of an obligation, and the cheque is dishonoured on presentation, commits this offence. The accused may escape liability only by proving that he had made arrangements with his bank to honour the cheque and that the bank was at fault; the burden of proof is on him.",
+   "ingredients": [
+    {
+     "id": "issued",
+     "text": "A cheque was issued by the accused",
+     "needs_any": [
+      "cheque_issued"
+     ]
+    },
+    {
+     "id": "purpose",
+     "text": "Issued towards repayment of a loan or fulfilment of an obligation",
+     "needs_any": [
+      "obligation"
+     ]
+    },
+    {
+     "id": "dishonoured",
+     "text": "The cheque was dishonoured on presentation to the bank",
+     "needs_any": [
+      "cheque_dishonoured"
+     ]
+    },
+    {
+     "id": "dishonesty",
+     "text": "Dishonest issuance (no arrangement with the bank to honour it)",
+     "needs_any": [
+      "cheque_dishonoured"
+     ]
+    }
+   ],
+   "punishment": "Imprisonment up to 3 years, or fine, or both.",
+   "max_years": 3,
+   "classification": {
+    "cognizable": true,
+    "bailable": false,
+    "triable_by": "Magistrate (1st class)",
+    "verify": false
+   },
+   "principles": [
+    "Non-bailable but outside the prohibitory clause of s.497(1) CrPC, so bail is the rule and refusal the exception (Tariq Bashir v. The State, PLD 1995 SC 34); bail is still not claimable as of right.",
+    "Courts have cautioned that s.489-F is a penal provision, not a recovery mechanism; whether the cheque was issued towards a loan or obligation is decided on evidence at trial."
+   ],
+   "keywords": [
+    "cheque",
+    "bounced",
+    "dishonoured",
+    "dishonored",
+    "489-F",
+    "insufficient funds",
+    "return memo",
+    "check bounce"
+   ],
+   "related": [
+    "CPC-O37",
+    "CrPC-154",
+    "CrPC-497",
+    "CrPC-498"
+   ]
+  },
+  {
+   "id": "PPC-506",
+   "act": "PPC",
+   "section": "503/506",
+   "cite": "Sections 503 and 506 PPC",
+   "title": "Criminal intimidation",
+   "summary": "Threatening a person with injury to his person, reputation or property (or that of someone he cares about), intending to cause alarm or to make him do or omit an act, is criminal intimidation (s.503). Section 506 prescribes the punishment, with a higher penalty for threats of death, grievous hurt, arson or imputing unchastity.",
+   "ingredients": [
+    {
+     "id": "threat",
+     "text": "A threat of injury to person, reputation or property",
+     "needs_any": [
+      "threat"
+     ]
+    },
+    {
+     "id": "intent",
+     "text": "Intent to cause alarm or to compel an act or omission",
+     "needs_any": [
+      "threat"
+     ]
+    }
+   ],
+   "punishment": "Up to 2 years, or fine, or both; up to 7 years if the threat is of death, grievous hurt, arson or imputing unchastity.",
+   "max_years": 7,
+   "classification": {
+    "cognizable": "varies",
+    "bailable": "varies",
+    "triable_by": "Magistrate",
+    "verify": true,
+    "note": "The simple limb is generally bailable; threats of death or grievous hurt are treated as non-bailable."
+   },
+   "principles": [
+    "Preserve recordings, messages and witness names: threats are proved mostly through digital evidence and witnesses."
+   ],
+   "keywords": [
+    "threat",
+    "threaten",
+    "dhamki",
+    "intimidation",
+    "extortion",
+    "blackmail",
+    "kill"
+   ],
+   "related": [
+    "CrPC-154"
+   ]
+  },
+  {
+   "id": "PPC-337",
+   "act": "PPC",
+   "section": "332-337",
+   "cite": "Sections 332 and 337-A to 337-L PPC",
+   "title": "Hurt (bodily injury)",
+   "summary": "Hurt means causing bodily pain, harm, disease, infirmity or impairment (s.332). Punishment and compensation depend on the kind of injury: head or face wounds (shajjah, s.337-A), body wounds (jurh, s.337-F) and other hurt (s.337-L).",
+   "ingredients": [
+    {
+     "id": "act",
+     "text": "An act causing bodily pain, harm, disease or infirmity",
+     "needs_any": [
+      "hurt"
+     ]
+    },
+    {
+     "id": "proof",
+     "text": "Medical proof of the injury (medico-legal certificate)",
+     "needs_any": [
+      "medical_proof"
+     ]
+    }
+   ],
+   "punishment": "Depends on the injury: imprisonment and/or compensation (arsh/daman) under the Qisas and Diyat provisions.",
+   "max_years": null,
+   "classification": {
+    "cognizable": "varies",
+    "bailable": "varies",
+    "triable_by": "Magistrate / Court of Session depending on the injury",
+    "verify": true
+   },
+   "principles": [
+    "Get the police letter for a medico-legal examination at a government hospital without delay; photograph the injuries."
+   ],
+   "keywords": [
+    "hurt",
+    "beaten",
+    "assault",
+    "injury",
+    "attacked",
+    "wounded",
+    "fracture",
+    "fight"
+   ],
+   "related": [
+    "CrPC-154"
+   ]
+  },
+  {
+   "id": "PECA-14",
+   "act": "PECA",
+   "section": "14",
+   "cite": "Section 14 PECA",
+   "title": "Electronic fraud (supplementary)",
+   "summary": "Using an information system or device, or deceiving a person through one, for wrongful gain in a way likely to cause harm to that person or another, is electronic fraud. Federal cybercrime investigators (NCCIA, formerly the FIA Cyber Crime Wing) handle such complaints.",
+   "ingredients": [
+    {
+     "id": "digital",
+     "text": "Deception carried out through an information system, app or online platform",
+     "needs_any": [
+      "deception_online"
+     ]
+    },
+    {
+     "id": "gain",
+     "text": "Wrongful gain and harm to the victim",
+     "needs_any": [
+      "money_trail"
+     ]
+    }
+   ],
+   "punishment": "Imprisonment up to 2 years, or fine up to PKR 10 million, or both.",
+   "max_years": 2,
+   "classification": {
+    "cognizable": "see PECA",
+    "bailable": "see PECA",
+    "triable_by": "Special court under PECA",
+    "verify": true
+   },
+   "principles": [
+    "Outside the four core codes: shown as a supplementary route for online scams, alongside an FIR for cheating."
+   ],
+   "keywords": [
+    "online fraud",
+    "electronic fraud",
+    "cyber",
+    "facebook",
+    "whatsapp",
+    "easypaisa",
+    "jazzcash",
+    "scam",
+    "phishing"
+   ],
+   "related": [
+    "PPC-420"
+   ]
+  },
+  {
+   "id": "CrPC-154",
+   "act": "CrPC",
+   "section": "154",
+   "cite": "Section 154 CrPC",
+   "title": "First Information Report (FIR)",
+   "summary": "Information about a cognizable offence given to the officer in charge of a police station must be recorded in writing, read over to the informant, signed by the informant and entered in the prescribed station register.",
+   "ingredients": [],
+   "punishment": "Procedural: opens police investigation of cognizable offences.",
+   "max_years": null,
+   "procedure": [
+    "Go to the police station with territorial jurisdiction (or send a written application).",
+    "Insist that the information is recorded, read over and signed.",
+    "Keep a stamped copy of your application and ask for a copy of the FIR."
+   ],
+   "principles": [
+    "Police must register an FIR when the information discloses a cognizable offence; refusal on the ground that the matter is 'civil' is challengeable before the Justice of the Peace under s.22-A(6)."
+   ],
+   "keywords": [
+    "fir",
+    "police station",
+    "register fir",
+    "complaint",
+    "sho"
+   ],
+   "related": [
+    "CrPC-22A",
+    "CrPC-173"
+   ]
+  },
+  {
+   "id": "CrPC-155",
+   "act": "CrPC",
+   "section": "155",
+   "cite": "Section 155 CrPC",
+   "title": "Non-cognizable offences",
+   "summary": "For a non-cognizable offence the police record the information but cannot investigate without an order of a competent Magistrate (s.155(2)); the complainant can alternatively approach the Magistrate directly by complaint.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "Check the offence classification first: the route (FIR vs Magistrate complaint) depends on it."
+   ],
+   "keywords": [
+    "non-cognizable",
+    "magistrate permission",
+    "ncr"
+   ],
+   "related": [
+    "CrPC-200"
+   ]
+  },
+  {
+   "id": "CrPC-22A",
+   "act": "CrPC",
+   "section": "22-A/22-B",
+   "cite": "Sections 22-A and 22-B CrPC",
+   "title": "Ex-officio Justice of the Peace (police refuses to register FIR)",
+   "summary": "Sessions Judges and Additional Sessions Judges act as ex-officio Justices of the Peace. Under s.22-A(6) the Justice of the Peace may issue directions to the police on a complaint about non-registration of a criminal case, transfer of investigation, or neglect, failure or excess by police authorities. Petitions are usually filed under ss.22-A and 22-B together.",
+   "ingredients": [
+    {
+     "id": "refusal",
+     "text": "The police refused or failed to register the FIR",
+     "needs_any": [
+      "police_refused"
+     ]
+    },
+    {
+     "id": "cognizable",
+     "text": "The information discloses a cognizable offence",
+     "needs_any": [
+      "cognizable_offence"
+     ]
+    }
+   ],
+   "punishment": "Procedural: direction to the SHO to register an FIR.",
+   "max_years": null,
+   "procedure": [
+    "Send a written application to the SHO, and a copy to the senior police officer (DPO/SP), by registered post or with receiving.",
+    "Petition the Sessions Judge (Justice of the Peace) of the district, attaching the application, proof of dispatch and an affidavit.",
+    "The Justice of the Peace may call a report from the SHO and direct registration of the FIR."
+   ],
+   "principles": [
+    "The remedy is for refusal to register a cognizable offence; the Justice of the Peace does not decide guilt or direct a particular outcome of the investigation."
+   ],
+   "keywords": [
+    "police refused",
+    "refused fir",
+    "22-a",
+    "justice of the peace",
+    "sho refused",
+    "no fir"
+   ],
+   "related": [
+    "CrPC-154"
+   ]
+  },
+  {
+   "id": "CrPC-173",
+   "act": "CrPC",
+   "section": "173",
+   "cite": "Section 173 CrPC",
+   "title": "Police report (challan) after investigation",
+   "summary": "On completing the investigation the police officer submits a report (the challan) to the Magistrate empowered to take cognizance, stating whether an offence appears to have been committed and by whom.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "Investigation must be completed without unnecessary delay; supply original documents for verification and keep copies."
+   ],
+   "keywords": [
+    "challan",
+    "investigation",
+    "police report",
+    "final report"
+   ],
+   "related": [
+    "CrPC-242"
+   ]
+  },
+  {
+   "id": "CrPC-200",
+   "act": "CrPC",
+   "section": "200",
+   "cite": "Section 200 CrPC",
+   "title": "Complaint before a Magistrate",
+   "summary": "A complainant may approach a Magistrate directly; the Magistrate examines the complainant on oath and decides whether to take cognizance, order an inquiry or dismiss the complaint. This is the usual route for non-cognizable offences.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "Attach documents and name the witnesses you will produce."
+   ],
+   "keywords": [
+    "private complaint",
+    "magistrate",
+    "direct complaint"
+   ],
+   "related": [
+    "CrPC-155"
+   ]
+  },
+  {
+   "id": "CrPC-242",
+   "act": "CrPC",
+   "section": "242/265-D/342",
+   "cite": "Sections 242, 265-D and 342 CrPC",
+   "title": "Framing of charge and trial",
+   "summary": "After the police report the court frames a charge (s.242 in Magistrate trials, s.265-D in Sessions trials). Prosecution evidence is recorded, the accused is examined under s.342, defence evidence may follow, and the court hears arguments and decides.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "Witnesses are examined and cross-examined and documents are exhibited according to the Qanun-e-Shahadat Order."
+   ],
+   "keywords": [
+    "charge",
+    "trial",
+    "evidence",
+    "witness",
+    "judgment"
+   ],
+   "related": [
+    "QSO-17"
+   ]
+  },
+  {
+   "id": "CrPC-497",
+   "act": "CrPC",
+   "section": "497",
+   "cite": "Section 497 CrPC",
+   "title": "Bail in non-bailable cases (post-arrest)",
+   "summary": "In non-bailable offences a court may release an arrested person on bail. The bar in s.497(1) applies where there are reasonable grounds to believe the accused is guilty of an offence punishable with death, life imprisonment or ten years' imprisonment (the prohibitory clause).",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "For offences outside the prohibitory clause, bail is the rule and refusal the exception (Tariq Bashir v. The State, PLD 1995 SC 34), but it is not an automatic right."
+   ],
+   "keywords": [
+    "bail",
+    "arrest",
+    "prohibitory clause"
+   ],
+   "related": [
+    "CrPC-498"
+   ]
+  },
+  {
+   "id": "CrPC-498",
+   "act": "CrPC",
+   "section": "498",
+   "cite": "Section 498 CrPC",
+   "title": "Pre-arrest bail",
+   "summary": "The High Court or Court of Session may direct that a person who apprehends arrest be released on bail if arrested. It is an extraordinary relief, usually granted where there are signs of malafide or ulterior motive.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "A complainant should expect the accused to seek pre-arrest bail after an FIR and should be ready to oppose it with documents."
+   ],
+   "keywords": [
+    "pre-arrest bail",
+    "anticipatory bail",
+    "protective bail"
+   ],
+   "related": [
+    "CrPC-497"
+   ]
+  },
+  {
+   "id": "CPC-9",
+   "act": "CPC",
+   "section": "9",
+   "cite": "Section 9 CPC",
+   "title": "Jurisdiction of civil courts",
+   "summary": "Civil courts have jurisdiction to try all suits of a civil nature unless their cognizance is expressly or impliedly barred by law.",
+   "ingredients": [],
+   "punishment": "Procedural: gateway to a civil suit.",
+   "max_years": null,
+   "principles": [
+    "A money-recovery, contract or property dispute is a suit of a civil nature and belongs in the civil court."
+   ],
+   "keywords": [
+    "civil suit",
+    "jurisdiction",
+    "civil court",
+    "recovery"
+   ],
+   "related": [
+    "CPC-15",
+    "CPC-20"
+   ]
+  },
+  {
+   "id": "CPC-15",
+   "act": "CPC",
+   "section": "15",
+   "cite": "Section 15 CPC",
+   "title": "Court of the lowest competent grade",
+   "summary": "Every suit must be instituted in the court of the lowest grade competent to try it, which is decided by the value of the suit under the provincial civil courts law.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "Check the current pecuniary limits of Civil Judges and District Judges for your province before filing."
+   ],
+   "keywords": [
+    "pecuniary jurisdiction",
+    "value of suit",
+    "civil judge"
+   ],
+   "related": [
+    "CPC-20"
+   ]
+  },
+  {
+   "id": "CPC-16",
+   "act": "CPC",
+   "section": "16",
+   "cite": "Section 16 CPC",
+   "title": "Suits about immovable property",
+   "summary": "Suits for recovery, partition, foreclosure, sale, redemption, determination of a right or interest in, or compensation for wrong to, immovable property are filed in the court within whose local limits the property is situated.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "For an agreement to sell a house or plot, file where the property lies."
+   ],
+   "keywords": [
+    "property",
+    "plot",
+    "house",
+    "immovable",
+    "territorial jurisdiction"
+   ],
+   "related": [
+    "CPC-20"
+   ]
+  },
+  {
+   "id": "CPC-20",
+   "act": "CPC",
+   "section": "20",
+   "cite": "Section 20 CPC",
+   "title": "Territorial jurisdiction (residual)",
+   "summary": "Other suits are instituted where the defendant resides, carries on business or works for gain, or where the cause of action wholly or partly arose.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "Where the loan was paid, the cheque dishonoured or the contract breached can give you a choice of forum."
+   ],
+   "keywords": [
+    "territorial jurisdiction",
+    "cause of action",
+    "defendant resides"
+   ],
+   "related": [
+    "CPC-15"
+   ]
+  },
+  {
+   "id": "CPC-O7R1",
+   "act": "CPC",
+   "section": "Order VII Rule 1",
+   "cite": "Order VII Rule 1 CPC",
+   "title": "Contents of a plaint",
+   "summary": "A plaint must state the court, the names and addresses of the parties, the facts constituting the cause of action and when it arose, the facts showing the court's jurisdiction, the relief claimed, the value of the suit for jurisdiction and court fee, and, where a claim looks time-barred, the ground of exemption.",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "A clean, complete plaint with annexed documents avoids early objections."
+   ],
+   "keywords": [
+    "plaint",
+    "suit",
+    "cause of action",
+    "relief"
+   ],
+   "related": [
+    "CPC-O7R11"
+   ]
+  },
+  {
+   "id": "CPC-O7R11",
+   "act": "CPC",
+   "section": "Order VII Rule 11",
+   "cite": "Order VII Rule 11 CPC",
+   "title": "Rejection of plaint",
+   "summary": "The court must reject a plaint that discloses no cause of action, is undervalued or insufficiently stamped and not corrected in time, or appears from its own statements to be barred by any law (which includes limitation).",
+   "ingredients": [],
+   "punishment": "Procedural: early dismissal risk.",
+   "max_years": null,
+   "principles": [
+    "A time-barred suit is exposed to rejection at the very start and, in any event, to dismissal under s.3 of the Limitation Act."
+   ],
+   "keywords": [
+    "rejection of plaint",
+    "barred by law",
+    "time barred",
+    "limitation"
+   ],
+   "related": [
+    "LA-3"
+   ]
+  },
+  {
+   "id": "CPC-O37",
+   "act": "CPC",
+   "section": "Order XXXVII",
+   "cite": "Order XXXVII CPC",
+   "title": "Summary suits on negotiable instruments",
+   "summary": "Suits upon bills of exchange, hundis and promissory notes (a cheque is a bill of exchange) can be filed as summary suits. The defendant must apply for leave to defend, with an affidavit disclosing a triable defence, within the time allowed after service of summons (ten days under the Order); if leave is refused or not sought, the plaintiff gets a decree.",
+   "ingredients": [
+    {
+     "id": "instrument",
+     "text": "The claim rests on a cheque, bill of exchange or promissory note",
+     "needs_any": [
+      "cheque_issued",
+      "promissory_note"
+     ]
+    },
+    {
+     "id": "dishonour",
+     "text": "Presentation and dishonour (bank return memo) or non-payment on the due date",
+     "needs_any": [
+      "cheque_dishonoured",
+      "promissory_note"
+     ]
+    }
+   ],
+   "punishment": "Remedy: decree for the amount due with costs, and interest where claimed; fast track compared with an ordinary suit.",
+   "max_years": null,
+   "principles": [
+    "The original instrument and the bank's dishonour memo are the foundation of a summary suit.",
+    "A civil summary suit and a criminal case under s.489-F PPC are independent and may proceed in parallel.",
+    "Limitation for a summary suit is three years from when the debt becomes payable (Art. 64-A), generally the date of dishonour; some decisions count from the cheque date, so file early."
+   ],
+   "keywords": [
+    "summary suit",
+    "cheque",
+    "promissory note",
+    "bill of exchange",
+    "leave to defend",
+    "recovery"
+   ],
+   "related": [
+    "PPC-489F",
+    "LA-ART64A"
+   ]
+  },
+  {
+   "id": "CPC-O39",
+   "act": "CPC",
+   "section": "Order XXXIX Rules 1 and 2",
+   "cite": "Order XXXIX Rules 1 and 2 CPC",
+   "title": "Temporary injunction (stay order)",
+   "summary": "While a suit is pending the court may restrain a party from selling, transferring or damaging disputed property, or from a continuing wrong. The applicant must show a prima facie case, balance of convenience and irreparable loss if the order is refused.",
+   "ingredients": [
+    {
+     "id": "prima_facie",
+     "text": "A prima facie case (written agreement, payment proof)",
+     "needs_any": [
+      "obligation_proof"
+     ]
+    },
+    {
+     "id": "risk",
+     "text": "Risk that the property will be sold or changed before judgment",
+     "needs_any": [
+      "property_claim"
+     ]
+    }
+   ],
+   "punishment": "Remedy: interim stay order preserving the property until the suit is decided.",
+   "max_years": null,
+   "principles": [
+    "File the injunction application together with the plaint and annex the agreement and payment receipt."
+   ],
+   "keywords": [
+    "injunction",
+    "stay order",
+    "restrain sale",
+    "status quo",
+    "property"
+   ],
+   "related": [
+    "SRA-12"
+   ]
+  },
+  {
+   "id": "CPC-TRIAL",
+   "act": "CPC",
+   "section": "Orders VIII-XXI",
+   "cite": "Orders VIII, XIV, XVIII, XX and XXI CPC",
+   "title": "Stages of an ordinary civil suit",
+   "summary": "After summons the defendant files a written statement (Order VIII); issues are framed (Order XIV); the parties lead evidence and witnesses are examined (Order XVIII); the court pronounces judgment and decree (Order XX); the decree is enforced through execution proceedings such as attachment of accounts or property (Order XXI).",
+   "ingredients": [],
+   "punishment": "Procedural.",
+   "max_years": null,
+   "principles": [
+    "Attesting witnesses and originals must be ready by the evidence stage."
+   ],
+   "keywords": [
+    "written statement",
+    "issues",
+    "evidence",
+    "decree",
+    "execution"
+   ],
+   "related": [
+    "QSO-17"
+   ]
+  },
+  {
+   "id": "QSO-17",
+   "act": "QSO",
+   "section": "17",
+   "cite": "Article 17 QSO",
+   "title": "Competence and number of witnesses",
+   "summary": "For financial or future obligations that are reduced to writing, the instrument must be attested by two men, or one man and two women, and evidence is led accordingly. In other matters the court may act on the testimony of one man or one woman or other evidence suited to the case.",
+   "ingredients": [],
+   "punishment": "Evidence rule.",
+   "max_years": null,
+   "principles": [
+    "An agreement attested by only one witness, or by none, is at risk of being held not proved.",
+    "Plan to produce the attesting witnesses in court."
+   ],
+   "keywords": [
+    "witnesses",
+    "attestation",
+    "two witnesses",
+    "financial obligation",
+    "agreement",
+    "stamp paper"
+   ],
+   "related": [
+    "QSO-79"
+   ]
+  },
+  {
+   "id": "QSO-73",
+   "act": "QSO",
+   "section": "73",
+   "cite": "Article 73 QSO",
+   "title": "Primary evidence",
+   "summary": "Primary evidence is the document itself produced for inspection of the court. Explanations added by the Electronic Transactions Ordinance, 2002 address electronic documents and their printouts.",
+   "ingredients": [],
+   "punishment": "Evidence rule.",
+   "max_years": null,
+   "principles": [
+    "Bring the original cheque, agreement or receipt to court; keep photocopies only as working copies."
+   ],
+   "keywords": [
+    "primary evidence",
+    "original document"
+   ],
+   "related": [
+    "QSO-74",
+    "QSO-75"
+   ]
+  },
+  {
+   "id": "QSO-74",
+   "act": "QSO",
+   "section": "74",
+   "cite": "Article 74 QSO",
+   "title": "Secondary evidence",
+   "summary": "Secondary evidence includes certified copies, copies made by mechanical processes that ensure accuracy and copies compared with them, copies made from or compared with the original, counterparts against the parties who did not execute them, and oral accounts of the contents by a person who has seen the document.",
+   "ingredients": [],
+   "punishment": "Evidence rule.",
+   "max_years": null,
+   "principles": [
+    "A photocopy is secondary evidence and is admitted only if the court is satisfied that one of the statutory exceptions applies (Article 76)."
+   ],
+   "keywords": [
+    "secondary evidence",
+    "photocopy",
+    "copy of agreement"
+   ],
+   "related": [
+    "QSO-73",
+    "QSO-75"
+   ]
+  },
+  {
+   "id": "QSO-75",
+   "act": "QSO",
+   "section": "75-77",
+   "cite": "Articles 75 to 77 QSO",
+   "title": "Proof by primary evidence; when secondary evidence is allowed",
+   "summary": "Documents must be proved by primary evidence except in the cases listed in Article 76, such as when the original is lost or destroyed, is held by the opponent, or cannot easily be moved. Under Article 77 the party relying on secondary evidence must generally first give the opponent notice to produce the original, subject to the exceptions listed there.",
+   "ingredients": [],
+   "punishment": "Evidence rule.",
+   "max_years": null,
+   "principles": [
+    "If the other side holds the original, serve a written notice to produce it and keep proof of service before relying on a copy."
+   ],
+   "keywords": [
+    "original lost",
+    "notice to produce",
+    "secondary evidence",
+    "foundation for secondary evidence"
+   ],
+   "related": [
+    "QSO-74"
+   ]
+  },
+  {
+   "id": "QSO-79",
+   "act": "QSO",
+   "section": "79",
+   "cite": "Article 79 QSO",
+   "title": "Proof of execution of attested documents",
+   "summary": "A document that the law requires to be attested cannot be used as evidence until at least two attesting witnesses, if alive, subject to the court's process and able to testify, have been called to prove its execution.",
+   "ingredients": [],
+   "punishment": "Evidence rule.",
+   "max_years": null,
+   "principles": [
+    "Keep contact details of both attesting witnesses; the case can fail if they are never produced."
+   ],
+   "keywords": [
+    "attesting witnesses",
+    "execution of document",
+    "attested document"
+   ],
+   "related": [
+    "QSO-17"
+   ]
+  },
+  {
+   "id": "QSO-164",
+   "act": "QSO",
+   "section": "164",
+   "cite": "Article 164 QSO",
+   "title": "Evidence from modern devices",
+   "summary": "In such cases as it considers appropriate, the court may allow evidence that has become available through modern devices or techniques, for example messages, emails, recordings, CCTV and electronic transfers. The Electronic Transactions Ordinance, 2002 gives legal recognition to electronic documents.",
+   "ingredients": [],
+   "punishment": "Evidence rule.",
+   "max_years": null,
+   "principles": [
+    "Admission is at the court's discretion: preserve the original device, show date, time and sender, and obtain certified printouts or a forensic extraction for key chats."
+   ],
+   "keywords": [
+    "whatsapp",
+    "digital evidence",
+    "screenshots",
+    "cctv",
+    "recording",
+    "electronic record",
+    "bank transfer"
+   ],
+   "related": [
+    "QSO-73"
+   ]
+  },
+  {
+   "id": "LA-3",
+   "act": "LA",
+   "section": "3",
+   "cite": "Section 3 Limitation Act",
+   "title": "Bar of limitation",
+   "summary": "Every suit instituted after the prescribed period must be dismissed, even if limitation has not been raised as a defence.",
+   "ingredients": [],
+   "punishment": "Bar: suit dismissed.",
+   "max_years": null,
+   "principles": [
+    "Limitation is checked by the court on its own; do not file a plainly barred suit without a ground of exemption."
+   ],
+   "keywords": [
+    "limitation",
+    "time barred",
+    "expired",
+    "dismissed"
+   ],
+   "related": [
+    "CPC-O7R11"
+   ]
+  },
+  {
+   "id": "LA-14",
+   "act": "LA",
+   "section": "14",
+   "cite": "Section 14 Limitation Act",
+   "title": "Time spent in a wrong court",
+   "summary": "Time spent bona fide prosecuting a proceeding in a court without jurisdiction, with due diligence, is excluded when computing limitation.",
+   "ingredients": [],
+   "punishment": "Exemption.",
+   "max_years": null,
+   "principles": [
+    "Useful only if an earlier case was actually pursued in good faith in the wrong forum."
+   ],
+   "keywords": [
+    "wrong forum",
+    "exclusion of time"
+   ],
+   "related": [
+    "LA-3"
+   ]
+  },
+  {
+   "id": "LA-18",
+   "act": "LA",
+   "section": "18",
+   "cite": "Section 18 Limitation Act",
+   "title": "Fraud or concealment",
+   "summary": "Where the right to sue was concealed from the plaintiff by fraud, the period runs from when the fraud or concealed right first became known to him.",
+   "ingredients": [],
+   "punishment": "Exemption.",
+   "max_years": null,
+   "principles": [
+    "Needs proof of fraud that actually concealed the right of action."
+   ],
+   "keywords": [
+    "fraud",
+    "concealment",
+    "knowledge"
+   ],
+   "related": [
+    "LA-3"
+   ]
+  },
+  {
+   "id": "LA-19",
+   "act": "LA",
+   "section": "19/20",
+   "cite": "Sections 19 and 20 Limitation Act",
+   "title": "Acknowledgment and part-payment",
+   "summary": "A written, signed acknowledgment of liability made to the creditor before the period expires, or a part-payment of the debt, starts a fresh period of limitation from that date.",
+   "ingredients": [],
+   "punishment": "Exemption.",
+   "max_years": null,
+   "principles": [
+    "It must be made before the original period ends; a later acknowledgment does not revive an expired claim by itself."
+   ],
+   "keywords": [
+    "acknowledgment",
+    "part payment",
+    "fresh period"
+   ],
+   "related": [
+    "ICA-25"
+   ]
+  },
+  {
+   "id": "LA-ART57",
+   "act": "LA",
+   "section": "Arts. 57-58",
+   "cite": "Articles 57 and 58 Limitation Act",
+   "title": "Suit for money lent (3 years)",
+   "summary": "A suit for money lent must be filed within three years. The Schedule counts time from when the loan is made; where a fixed repayment date was agreed, courts have also looked at that date, so the safest course is to count from the loan date.",
+   "ingredients": [],
+   "punishment": "Period: 3 years.",
+   "max_years": null,
+   "principles": [
+    "Count from the date the money was handed over, and treat any later repayment date as a possible but less cautious start."
+   ],
+   "keywords": [
+    "loan",
+    "money lent",
+    "qarz",
+    "udhaar"
+   ],
+   "related": [
+    "LA-ART115"
+   ],
+   "verify": true
+  },
+  {
+   "id": "LA-ART73",
+   "act": "LA",
+   "section": "73",
+   "cite": "Article 73 Limitation Act",
+   "title": "Suit on a bill of exchange or note payable on demand (3 years from its date)",
+   "summary": "A suit on a bill of exchange (which includes a cheque) or a promissory note payable on demand, not accompanied by a writing postponing the right to sue, must be filed within three years from the date of the bill or note. Courts have applied it to stale cheques, so defendants often plead it against cheque claims.",
+   "ingredients": [],
+   "punishment": "Period: 3 years.",
+   "max_years": null,
+   "principles": [
+    "For a summary suit under Order XXXVII, Article 64-A is usually applied instead (three years from when the debt becomes payable), but because some decisions count from the date written on the cheque, treat the cheque date as your safest deadline."
+   ],
+   "keywords": [
+    "cheque",
+    "bill of exchange",
+    "stale cheque",
+    "limitation",
+    "promissory note"
+   ],
+   "related": [
+    "LA-ART64A",
+    "CPC-O37"
+   ],
+   "verify": true
+  },
+  {
+   "id": "LA-ART113",
+   "act": "LA",
+   "section": "113",
+   "cite": "Article 113 Limitation Act",
+   "title": "Suit for specific performance (3 years)",
+   "summary": "A suit for specific performance of a contract must be filed within three years from the date fixed for performance or, if none is fixed, from when the plaintiff has notice that performance is refused.",
+   "ingredients": [],
+   "punishment": "Period: 3 years.",
+   "max_years": null,
+   "principles": [
+    "Where the agreement fixes a date for the registry or sale deed, time runs from that date."
+   ],
+   "keywords": [
+    "specific performance",
+    "agreement to sell",
+    "registry",
+    "sale deed"
+   ],
+   "related": [
+    "SRA-12"
+   ],
+   "verify": true
+  },
+  {
+   "id": "LA-ART115",
+   "act": "LA",
+   "section": "115",
+   "cite": "Article 115 Limitation Act",
+   "title": "Breach of contract not in registered writing (3 years)",
+   "summary": "A suit for compensation for breach of a contract that is not in a registered writing must be filed within three years from the date of the breach.",
+   "ingredients": [],
+   "punishment": "Period: 3 years.",
+   "max_years": null,
+   "principles": [
+    "A stamp-paper agreement is not a registered document unless it was registered with the sub-registrar."
+   ],
+   "keywords": [
+    "breach of contract",
+    "damages",
+    "compensation"
+   ],
+   "related": [
+    "LA-ART116"
+   ],
+   "verify": true
+  },
+  {
+   "id": "LA-ART116",
+   "act": "LA",
+   "section": "116",
+   "cite": "Article 116 Limitation Act",
+   "title": "Breach of registered written contract (6 years)",
+   "summary": "A suit for compensation for breach of a contract in registered writing may be filed within six years from the date the period would begin to run for a similar unregistered contract.",
+   "ingredients": [],
+   "punishment": "Period: 6 years.",
+   "max_years": null,
+   "principles": [
+    "Check whether your agreement was actually registered; registration can extend the period."
+   ],
+   "keywords": [
+    "registered contract",
+    "six years"
+   ],
+   "related": [
+    "LA-ART115"
+   ],
+   "verify": true
+  },
+  {
+   "id": "LA-ART120",
+   "act": "LA",
+   "section": "120",
+   "cite": "Article 120 Limitation Act",
+   "title": "Residuary article (6 years)",
+   "summary": "A suit for which no period is provided elsewhere in the Schedule must be filed within six years from when the right to sue accrues.",
+   "ingredients": [],
+   "punishment": "Period: 6 years.",
+   "max_years": null,
+   "principles": [
+    "Only applies when no specific article fits your claim."
+   ],
+   "keywords": [
+    "residuary",
+    "six years"
+   ],
+   "related": [
+    "LA-ART115"
+   ],
+   "verify": true
+  },
+  {
+   "id": "SRA-12",
+   "act": "SRA",
+   "section": "12",
+   "cite": "Section 12 Specific Relief Act",
+   "title": "Specific performance of contracts (supplementary)",
+   "summary": "A court may enforce specific performance of a contract where compensation in money would not give adequate relief. Unless the contrary is proved, the court presumes that breach of a contract to transfer immovable property cannot be adequately compensated in money.",
+   "ingredients": [
+    {
+     "id": "contract",
+     "text": "A concluded written or oral contract to sell the property",
+     "needs_any": [
+      "obligation_proof",
+      "obligation"
+     ]
+    },
+    {
+     "id": "readiness",
+     "text": "The buyer was and remains ready and willing to perform (payment trail)",
+     "needs_any": [
+      "money_trail"
+     ]
+    }
+   ],
+   "punishment": "Remedy: decree directing the seller to execute the sale deed, with refund or compensation as alternative relief.",
+   "max_years": null,
+   "principles": [
+    "Plead readiness and willingness to pay the balance price, and claim refund of the advance as alternative relief."
+   ],
+   "keywords": [
+    "specific performance",
+    "agreement to sell",
+    "registry",
+    "sale deed",
+    "property"
+   ],
+   "related": [
+    "LA-ART113",
+    "CPC-O39"
+   ]
+  },
+  {
+   "id": "ICA-25",
+   "act": "ICA",
+   "section": "25(3)",
+   "cite": "Section 25(3) Contract Act",
+   "title": "Written promise to pay a time-barred debt (supplementary)",
+   "summary": "A promise, made in writing and signed by the debtor or his authorised agent, to pay wholly or partly a debt that could have been enforced but for the law of limitation, is enforceable as a contract.",
+   "ingredients": [],
+   "punishment": "Remedy route for expired debts.",
+   "max_years": null,
+   "principles": [
+    "The debtor must sign a fresh written promise; the creditor's own demand notice does not create one."
+   ],
+   "keywords": [
+    "time barred debt",
+    "fresh promise",
+    "acknowledgment"
+   ],
+   "related": [
+    "LA-19"
+   ]
+  },
+  {
+   "id": "LA-ART64A",
+   "act": "LA",
+   "section": "64-A",
+   "cite": "Article 64-A Limitation Act",
+   "verify": true,
+   "title": "Summary suit under Order XXXVII (3 years)",
+   "summary": "A suit under Order XXXVII CPC must be filed within three years from when the debt becomes payable. Several High Court decisions treat the date a cheque was dishonoured as the date the debt became payable.",
+   "ingredients": [],
+   "punishment": "Period: 3 years.",
+   "max_years": null,
+   "principles": [
+    "Some decisions count three years from the date written on the cheque (Article 73): file well before that date.",
+    "Section 5 (condonation of delay) cannot be relied on to rescue a late summary suit."
+   ],
+   "keywords": [
+    "summary suit",
+    "order xxxvii",
+    "cheque",
+    "limitation",
+    "debt payable"
+   ],
+   "related": [
+    "CPC-O37",
+    "LA-ART73"
+   ]
+  },
+  {
+   "id": "QSO-72",
+   "act": "QSO",
+   "section": "72",
+   "cite": "Article 72 QSO",
+   "title": "Proof of contents of documents",
+   "summary": "The contents of documents may be proved either by primary evidence or by secondary evidence. Articles 73 and 74 then define each, and Articles 75 to 77 say when each may be used.",
+   "ingredients": [],
+   "punishment": "Evidence rule.",
+   "max_years": null,
+   "principles": [
+    "Start from the original: it is primary evidence (Art. 73) and a photocopy is secondary evidence (Art. 74)."
+   ],
+   "keywords": [
+    "contents of documents",
+    "primary evidence",
+    "secondary evidence"
+   ],
+   "related": [
+    "QSO-73",
+    "QSO-74",
+    "QSO-75"
+   ]
+  }
+ ]
+}

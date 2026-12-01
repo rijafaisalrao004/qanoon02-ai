@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QanoonAI: Pakistani legal case assistant</title>
+<meta name="description" content="Find out which Pakistani law applies to your dispute, check your deadlines, audit your evidence and get a court-ready draft.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%230A4329'/%3E%3Cpath d='M20 8v22M11 12h18M11 12l-4 9h8zM29 12l-4 9h8zM13 31h14' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Public+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500&text=%D9%82%D8%A7%D9%86%D9%88%D9%86&display=swap">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the case form</a>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 8v22M11 12h18M11 12l-4 9h8zM29 12l-4 9h8zM13 31h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1>QanoonAI <span class="ur" lang="ur" dir="rtl">قانون</span></h1>
+        <p class="tag">Neuro-Symbolic Legal Intelligence for Pakistan</p>
+      </div>
+    </div>
+    <p class="codes" aria-label="Active legal codes: Pakistan Penal Code, Code of Criminal Procedure, Code of Civil Procedure, Qanun-e-Shahadat Order">PPC • CrPC • CPC • Qanun-e-Shahadat</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <noscript><p class="alert">QanoonAI needs JavaScript to run. Please enable it and reload.</p></noscript>
+
+  <section class="intake-wrap" aria-labelledby="h-intake">
+    <h2 id="h-intake">Describe your dispute</h2>
+    <p class="lede">Write in English or Roman Urdu: what happened, who is involved, how much money, when, and what proof you hold.</p>
+
+    <h3 class="mini">Test a ready-made case in one click</h3>
+    <div id="samples" class="samples" role="group" aria-label="Sample cases"></div>
+
+    <form id="case-form" class="intake" novalidate>
+      <div class="col-main">
+        <label for="story" class="lab">Your account</label>
+        <textarea id="story" rows="10" maxlength="4000" placeholder="Example: My business partner took PKR 400,000 in January 2025 on a written stamp paper and gave me a cheque that bounced. I live in Lahore."></textarea>
+        <p class="counter"><span id="count">0</span> of 4000 characters</p>
+        <div id="error" class="alert" role="alert" hidden></div>
+        <button id="go" class="btn" type="submit">Analyze my case</button>
+      </div>
+      <aside class="col-side" aria-label="Optional details">
+        <h3>Optional details</h3>
+        <div class="field"><label for="city">City</label><input id="city" type="text" list="cities" maxlength="60" autocomplete="off" placeholder="e.g. Lahore"><datalist id="cities"></datalist></div>
+        <div class="field"><label for="uname">Your name (printed on the drafts)</label><input id="uname" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Ayesha Siddiqui"></div>
+        <div class="field"><label for="idate">Date of the incident</label><input id="idate" type="date"></div>
+        <div class="field"><label for="stage">Where things stand</label><select id="stage"></select></div>
+        <details class="field ev"><summary>Proof you hold</summary><div id="evidence" class="evgrid"></div></details>
+        <ol class="how" aria-label="How your case is analyzed">
+          <li>Gemini reads your story and extracts the facts.</li>
+          <li>A rule engine applies statutes, deadlines and evidence rules.</li>
+          <li>Every section cited comes from a verified statute base.</li>
+          <li>Court-ready drafts are written from your facts.</li>
+        </ol>
+      </aside>
+    </form>
+  </section>
+
+  <section id="results" class="results" aria-label="Case analysis" aria-live="polite" hidden>
+    <div id="verdict" tabindex="-1"></div>
+    <div id="tabs" class="tabs" role="tablist" aria-label="Analysis cards"></div>
+    <div id="panels"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>Legal information, not legal advice.</strong> QanoonAI provides legal information and drafting assistance under Pakistani statutes (PPC, CrPC, CPC, Qanun-e-Shahadat Order and the Limitation Act). It does not replace a licensed Advocate: have a lawyer review every draft before you file or send it.</p>
+    <p>Your account is not saved on our server. When Gemini is enabled, the text you submit is sent to the Gemini API to extract facts.</p>
+  </div>
+</footer>
+
+<dialog id="ref" aria-labelledby="ref-title">
+  <div id="ref-body"></div>
+  <form method="dialog"><button class="btn ghost" type="submit">Close</button></form>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
